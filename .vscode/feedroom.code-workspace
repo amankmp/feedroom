@@ -1,0 +1,9 @@
+{
+  "folders": [
+    { "path": "../you-have-to-build-everyting-in" }
+  ],
+  "settings": {
+    "files.exclude": { "**/.git": true, "**/.DS_Store": true },
+    "editor.formatOnSave": true
+  }
+}
