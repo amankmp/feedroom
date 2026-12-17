@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#180e10" />
+  <meta name="description" content="The independent creator's content studio. Plan, make, and publish stories with a connected team of specialized agents." />
+  <title>FEEDROOM — Your content, in motion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;450;500;550;600;650;700;750;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./src/styles/styles.css" />
+  <link rel="stylesheet" href="./src/styles/editorial.css" />
+  <link rel="stylesheet" href="./src/styles/workspace.css" />
+</head>
+<body>
+  <header class="nav wrap">
+    <a class="brand" href="#home" aria-label="Feedroom home"><span class="brand-mark"><span></span><span></span><span></span></span>FEEDROOM</a>
+    <nav aria-label="Main navigation"><a href="#studio">The team</a><a href="#workspace">Workspace</a><a href="#workflow">How it works</a></nav>
+    <a class="nav-cta" href="#workspace">Open the workspace</a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main id="home">
+    <section class="hero wrap">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="eyebrow-line"></span> A CREATIVE STUDIO FOR YOUR CHANNEL</div>
+        <h1>Make things<br />people want<br /><span>to feel.</span></h1>
+        <p class="hero-description">You bring the idea. We help turn it into a video and two stories your audience will want to watch.</p>
+        <div class="hero-actions"><a href="#studio" class="button button-primary">Step into the studio</a><a href="#workflow" class="text-link">Take the long way down <span aria-hidden="true">↓</span></a></div>
+        <div class="hero-note"><span class="note-rule"></span><span>Made for creators<br />who care about the craft.</span></div>
+      </div>
+      <div class="hero-art reveal" aria-label="Illustration of a film frame showing a sunlit landscape">
+        <div class="art-grid"></div><div class="art-sun"></div><div class="art-mountain mountain-back"></div><div class="art-mountain mountain-front"></div>
+        <div class="art-ground"></div><div class="art-film-frame"><span>FIELD NOTES&nbsp; / &nbsp;FRAME 06</span><span>STORY IN PROGRESS</span></div>
+        <div class="art-caption"><span class="caption-marker"></span><span>Behind the scenes, finding the shot.</span></div>
+        <div class="art-index">F / 001—025</div>
+      </div>
+    </section>
+
+    <section class="manifesto" id="approach"><div class="wrap manifesto-inner reveal"><span class="eyebrow"><span class="eyebrow-line"></span> THE THOUGHT BEHIND IT</span><p>Good content doesn’t come from a button. It comes from <span>paying attention</span>—to your audience, to the moment, and to what you want to say.</p><span class="manifesto-credit">YOUR POINT OF VIEW STAYS AT THE CENTER.</span></div></section>
+
+    <section class="studio-section wrap" id="studio">
+      <div class="section-head reveal"><div><span class="eyebrow"><span class="eyebrow-line"></span> MEET YOUR CREATIVE TEAM</span><h2>A good post takes<br />a few good minds.</h2></div><p>One team finds the story, makes the visuals, checks the plan, and learns from what your audience responds to.</p></div>
+      <div class="studio-shell reveal"><div class="studio-toolbar"><div class="toolbar-title"><span class="live-mark"></span> A CONTENT DAY, UNFOLDING</div><div class="toolbar-context"><span class="toolbar-date">TODAY'S RUN</span><span class="toolbar-divider"></span><span class="toolbar-slot">1 VIDEO&nbsp;&nbsp; · &nbsp;&nbsp;2 STORIES</span></div></div>
+        <div class="network-stage"><svg class="connections" viewBox="0 0 1000 348" preserveAspectRatio="none" aria-hidden="true"><path class="wire wire-a" d="M157 85 C290 85 290 167 423 167"/><path class="wire wire-b" d="M157 167 C278 167 301 167 423 167"/><path class="wire wire-c" d="M157 249 C290 249 290 167 423 167"/><path class="wire wire-d" d="M577 167 C700 167 703 85 843 85"/><path class="wire wire-e" d="M577 167 C694 167 720 167 843 167"/><path class="wire wire-f" d="M577 167 C700 167 703 249 843 249"/><circle class="wire-pulse" r="3"><animateMotion dur="3.5s" repeatCount="indefinite" path="M157 85 C290 85 290 167 423 167"/></circle><circle class="wire-pulse pulse-2" r="3"><animateMotion dur="4s" repeatCount="indefinite" path="M577 167 C700 167 703 85 843 85"/></circle></svg>
+          <div class="agent-column inputs"><article class="agent" data-agent="story"><span class="agent-icon icon-red">ST</span><div><h3>Story writer</h3><p>Writes your script</p></div></article><article class="agent" data-agent="prompt"><span class="agent-icon icon-yellow">PR</span><div><h3>Visual planner</h3><p>Plans the shots</p></div></article><article class="agent" data-agent="planner"><span class="agent-icon icon-yellow">PL</span><div><h3>Daily planner</h3><p>Keeps posts on track</p></div></article></div>
+          <article class="agent central-agent" data-agent="producer"><span class="central-orbit orbit-one"></span><span class="central-orbit orbit-two"></span><span class="agent-icon icon-blue">CR</span><h3>Studio producer</h3><p>Keeps the pieces together</p><span class="central-badge">THE CONNECTING THREAD</span></article>
+          <div class="agent-column outputs"><article class="agent" data-agent="visual"><span class="agent-icon icon-blue">VI</span><div><h3>Video maker</h3><p>Turns shots into a video</p></div></article><article class="agent" data-agent="insights"><span class="agent-icon icon-blue">IN</span><div><h3>Audience researcher</h3><p>Checks what people like</p></div></article><article class="agent" data-agent="publisher"><span class="agent-icon icon-red">PU</span><div><h3>Social publisher</h3><p>Prepares your posts</p></div></article></div>
+        </div><div class="studio-foot"><span>Here’s how the team works together</span><button id="replay" class="replay-button"><span>↺</span> Replay</button><span class="studio-foot-right"><span class="foot-pulse"></span> Everyone’s connected</span></div></div>
+    </section>
+
+    <section class="workspace-section" id="workspace">
+      <div class="wrap workspace-intro reveal"><span class="eyebrow"><span class="eyebrow-line"></span> YOUR CREATOR WORKSPACE</span><div class="workspace-intro-row"><h2>See the work<br />as it takes shape.</h2><p>Review the script, image prompts, reference frames and video draft. Your team’s work stays together, ready for your notes.</p></div></div>
+      <div class="workspace-board reveal">
+        <div class="workspace-topbar"><div class="workspace-project"><span class="workspace-project-mark">F</span><div><strong>Today’s content</strong><span id="workspace-run-label">Example workspace · sample content</span></div></div><div class="workspace-plan"><span>DAILY PLAN</span><strong>1 video · 2 stories</strong></div><span class="workspace-menu" aria-hidden="true">···</span></div>
+        <form class="api-login" id="api-login"><label>API username<input id="api-user" autocomplete="username" placeholder="Username" required /></label><label class="password-field">API password<input id="api-password" type="password" autocomplete="current-password" placeholder="Password" required /></label><button class="connect-button" type="submit">Connect agents</button><span class="api-status" id="api-status" role="status">Sign in to run connected agents. Credentials stay in this tab.</span></form>
+        <form class="run-brief" id="run-brief"><label for="run-topic">What should today’s video be about?</label><div class="run-brief-controls"><input id="run-topic" placeholder="Describe your idea in a sentence" required /><button class="run-button" type="submit">Write script with Claude</button></div><span id="run-status" role="status">Scripts and prompts use Claude. Images use Gemini. Video uses HeyGen.</span></form>
+        <div class="workspace-layout">
+          <aside class="work-rail" aria-label="Content production steps"><div class="rail-heading">THE TEAM’S WORK</div>
+            <button class="work-item is-selected" data-view="script"><span class="work-avatar avatar-story">SW</span><span class="work-person"><strong>Story writer</strong><small>Video script</small></span><span class="work-state state-ready">Example</span></button>
+            <button class="work-item" data-view="prompts"><span class="work-avatar avatar-prompt">VP</span><span class="work-person"><strong>Visual planner</strong><small>Image prompts</small></span><span class="work-state state-ready">Example</span></button>
+            <button class="work-item" data-view="images"><span class="work-avatar avatar-image">IM</span><span class="work-person"><strong>Image maker</strong><small>Reference images</small></span><span class="work-state state-example">Example</span></button>
+            <button class="work-item" data-view="video"><span class="work-avatar avatar-video">VM</span><span class="work-person"><strong>Video maker</strong><small>HeyGen draft</small></span><span class="work-state state-pending">Not started</span></button>
+            <button class="work-item" data-view="activity"><span class="work-avatar avatar-notes">AL</span><span class="work-person"><strong>Audience listener</strong><small>Post analysis</small></span><span class="work-state state-pending">After posting</span></button>
+            <div class="rail-note">Your approval comes before anything is published.</div>
+          </aside>
+          <div class="work-preview"><div class="preview-head"><div><span class="preview-kicker" id="preview-kicker">SCRIPT · EXAMPLE</span><h3 id="preview-title">A small habit that changed my mornings</h3></div><span class="output-tools"><button class="output-action" id="output-action" type="button" hidden></button><button class="copy-output" id="copy-output" type="button">Copy</button></span></div><div class="preview-content" id="preview-content" aria-live="polite"></div><div class="preview-footer"><span class="preview-disclaimer" id="preview-disclaimer">Sample content for the workspace preview</span><span class="preview-actions"><button class="review-button" id="review-output" type="button">Mark reviewed</button></span></div></div>
+        </div><div class="workspace-bottom"><span>Scripts, prompts, images and video drafts stay in one review space.</span><span>Nothing publishes without your say.</span></div>
+      </div>
+    </section>
+
+    <section class="workflow-section" id="workflow"><div class="wrap"><div class="workflow-heading reveal"><span class="eyebrow"><span class="eyebrow-line"></span> HOW A POST GETS MADE</span><h2>From your first idea<br />to ready to post.</h2><p>A clear, hands-on process. You can follow along and make the final call.</p></div><div class="steps"><article class="step reveal"><h3>Find the story.</h3><p>We help turn a thought, an opinion, or a moment from your day into a story worth sharing.</p></article><article class="step reveal"><h3>Make it visual.</h3><p>Build a script and image plan, then shape the shots into a video and two stories.</p></article><article class="step reveal"><h3>Learn as you go.</h3><p>See what people watched, saved, and shared. Use that to make the next post more your own.</p></article></div></div></section>
+
+    <section class="closing wrap"><div class="closing-accent"></div><div class="closing-copy reveal"><span class="eyebrow"><span class="eyebrow-line"></span> A STUDIO SHOULD FEEL LIKE A STUDIO</span><h2>Your voice is the<br />whole <span>point.</span></h2><p>The work gets a little lighter when the right people have your back. Come meet your new creative team.</p><a class="button button-primary" href="#studio">Meet the team</a></div><div class="closing-art reveal"><div class="closing-art-inner"><span class="closing-stamp">F<br />R</span><span class="closing-art-copy">MAKE SOMETHING<br />WORTH SOMEONE'S<br />TIME.</span><span class="closing-art-bottom">A NOTE FROM THE STUDIO&nbsp;&nbsp; / &nbsp;&nbsp;001</span></div></div></section>
+  </main>
+
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand footer-brand" href="#home"><span class="brand-mark"><span></span><span></span><span></span></span>FEEDROOM</a><span class="footer-note">A LITTLE MORE ROOM FOR GOOD IDEAS.</span><a class="footer-top" href="#home">BACK TO THE TOP ↑</a><span class="footer-copy">MADE WITH INTENTION.</span></div></footer>
+  <script src="./src/scripts/script.js"></script>
+</body>
+</html>
+
